@@ -1,6 +1,6 @@
 ---
 name: just-do-it
-description: Silent execution mode. Do exactly what the user asked, nothing more, then reply only "Done". Trigger: /just-do-it.
+description: 'Silent execution mode. Do exactly what the user asked, nothing more, then reply only "Done". Trigger: /just-do-it.'
 ---
 
 # Just Do It
